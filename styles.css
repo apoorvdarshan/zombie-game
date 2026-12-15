@@ -974,6 +974,23 @@ canvas {
   font-weight: 300;
 }
 
+/* Visitor count under "Built with Three.js" (script.js shows it once the
+   count loads). The negative margins tuck it into the gap above "Made by",
+   so it takes no room and nothing on the menu moves. */
+.menu-screen .visit-count {
+  flex-shrink: 0;
+  height: 16px;
+  margin: -8px 0;
+  font-size: 13px;
+  line-height: 16px;
+  opacity: 0.7;
+  visibility: hidden;
+}
+
+.menu-screen .visit-count.loaded {
+  visibility: visible;
+}
+
 /* Zombie particles animation */
 @keyframes zombieParticles {
   0% {
