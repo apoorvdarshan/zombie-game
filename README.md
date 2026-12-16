@@ -1,75 +1,53 @@
 # Zombie Survival FPS
 
-A modern 3D zombie survival game built with Three.js featuring professional UI design, authentic weapon sounds, and advanced tactical systems.
+[Play in your browser](https://zombie-game.apoorvdarshan.com) · [View source](https://github.com/apoorvdarshan/zombie-game)
 
-<p align="center">
-  <a href="https://zombie-game.apoorvdarshan.com">
-    <img src="https://img.shields.io/badge/🎮_Play_Live-4CAF50?style=for-the-badge&logoColor=white" alt="Play Live"/>
-  </a>
-  <a href="https://github.com/apoorvdarshan/zombie-game">
-    <img src="https://img.shields.io/badge/📂_View_Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Code"/>
-  </a>
-</p>
+How many waves can you survive? In this first-person Three.js game, you get five seconds between waves. Keep an eye on the radar and use the break to pick up health and ammo before the next crowd arrives.
 
-## 📸 Preview
+Choose **Start Game**, then select **Click to play** to give the game control of your mouse. Use a desktop browser with a keyboard and mouse.
 
 https://github.com/user-attachments/assets/ac1ff468-1634-48f5-9327-cc1fa36014c2
 
-## 🎮 Features
+## Controls
 
-- **Wave Survival**: Endless zombie waves with increasing difficulty
-- **Dual Weapons**: Rifle (unlimited) & Machine Gun (150 rounds)
-- **4 Zombie Types**: Normal, Runner, Tank, Brute
-- **Modern UI**: Glass-morphism design with military radar & health bar
-- **Ammo System**: Collectible ammo packs for machine gun
-- **Social Media Ads**: Your handles displayed on in-game buildings
+| Input | Action |
+| --- | --- |
+| WASD or arrow keys | Move |
+| Mouse | Look around |
+| Left click | Fire once with the rifle; hold for automatic fire with the machine gun |
+| Right click | Switch weapons |
+| Esc | Pause and release the mouse |
 
-## 🚀 Setup
+## What changes each wave?
 
-**Important**: Must be served via HTTP/HTTPS (not file://) for audio loading.
+The waves keep coming. New types join the mix at these milestones, so you might see a Brute as early as wave 6.
 
-### Quick Start
+| First possible wave | Zombie | What to expect |
+| ---: | --- | --- |
+| 1 | Normal | The baseline for speed and health |
+| 2 | Runner | Faster, with less health |
+| 4 | Tank | Slow, with more health |
+| 6 | Brute | A rare, oversized boss |
+
+Walk over a health pack to recover up to **25 HP**. Ammo packs restore up to **60 rounds** to the machine gun, which holds **150**. If you're already full, the corresponding pack stays on the map.
+
+## Run locally
+
+With Git and Python 3 installed:
 
 ```bash
+git clone https://github.com/apoorvdarshan/zombie-game.git
 cd zombie-game
-python -m http.server 8080
-# Open http://localhost:8080
+python3 -m http.server 8080 --bind 127.0.0.1
 ```
 
-Or use VS Code Live Server extension.
+Open [http://127.0.0.1:8080](http://127.0.0.1:8080). You can also serve the project with VS Code's Live Server extension. Use HTTP or HTTPS because opening `index.html` directly with `file://` can prevent audio from loading.
 
-### Controls
+The game uses WebGL, Web Audio, Pointer Lock and modern JavaScript. Keep an internet connection even when running locally: the page loads Three.js r128 and its helpers from CDNs.
 
-- **Move**: WASD/Arrow Keys | **Look**: Mouse | **Shoot**: Left Click
-- **Switch Weapons**: Right Click | **Pause**: ESC
+## Credits
 
-## 🌐 Requirements
+The signs on the buildings feature developer Apoorv Darshan's social handles:
+[GitHub](https://github.com/apoorvdarshan) · [LinkedIn](https://www.linkedin.com/in/apoorvdarshan/) · [X](https://x.com/apoorvdarshan) · [YouTube](https://www.youtube.com/@apoorvdarshan) · [Instagram](https://www.instagram.com/apoorvxi)
 
-- Modern browser with WebGL, Web Audio API, and ES6+ support
-- HTTP/HTTPS server (Chrome 90+, Firefox 88+, Safari 14+, Edge 90+)
-
-## 📧 Social Media
-
-Developer's handles (also advertised on in-game buildings):
-
-<p align="center">
-  <a href="https://github.com/apoorvdarshan">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-  <a href="https://www.linkedin.com/in/apoorvdarshan/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://x.com/apoorvdarshan">
-    <img src="https://img.shields.io/badge/-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/>
-  </a>
-  <a href="https://www.youtube.com/@apoorvdarshan">
-    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/>
-  </a>
-  <a href="https://www.instagram.com/apoorvxi">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-  </a>
-</p>
-
----
-
-**Built with ❤️ using Three.js and modern web technologies**
+[MIT License](LICENSE) © 2025 Apoorv Darshan
