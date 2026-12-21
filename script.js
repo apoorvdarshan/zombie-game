@@ -4486,7 +4486,7 @@ window.updateMasterVolume = updateMasterVolume;
 // shown.
 {
   const VISITS_URL = "https://visits.apoorvdarshan.com/v1/zombie-game";
-  const VISIT_DAY_KEY = "visit-day";
+  const VISIT_DAY_KEY = "zombie-game:visit-day";
 
   const formatVisits = (n) =>
     new Intl.NumberFormat("en-US").format(n) +

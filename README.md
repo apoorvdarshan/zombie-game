@@ -3,7 +3,7 @@
 A modern 3D zombie survival game built with Three.js featuring professional UI design, authentic weapon sounds, and advanced tactical systems.
 
 <p align="center">
-  <a href="https://zombie-game.apoorvdarshan.com">
+  <a href="https://apoorvdarshan.github.io/zombie-game/">
     <img src="https://img.shields.io/badge/🎮_Play_Live-4CAF50?style=for-the-badge&logoColor=white" alt="Play Live"/>
   </a>
   <a href="https://github.com/apoorvdarshan/zombie-game">
