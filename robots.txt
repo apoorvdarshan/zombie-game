@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://zombie-game.apoorvdarshan.com/sitemap.xml
